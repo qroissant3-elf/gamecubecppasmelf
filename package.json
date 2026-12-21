@@ -10,5 +10,8 @@
     "type": "git",
     "url": "git+https://github.com/qroissant3-elf/gamecubecppasmelf.git"
   },
-  "license": "GPL-3.0-or-later"
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "@qgoissant_elf/gamecube-elf": "^0.0.0-stage"
+  }
 }

@@ -1,5 +1,7 @@
 build/
 archive/
+node_modules/
+*-lock.json
 *.elf
 *.o
 *.d
