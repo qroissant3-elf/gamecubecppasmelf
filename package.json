@@ -1,0 +1,17 @@
+{
+  "name": "@qroissant3-elf/gamecubecppasmelf-download",
+  "version": "1.0.1",
+  "description": "gamecube ELF archives (gamecubelf.tzst and debug.tbz2)",
+  "files": [
+    "archive/gamecubelf.tzst",
+    "archive/debug.tbz2"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qroissant3-elf/gamecubecppasmelf.git"
+  },
+  "license": "GPL-3.0-or-later",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
